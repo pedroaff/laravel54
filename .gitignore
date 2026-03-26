@@ -1,0 +1,15 @@
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+.env
+.env.local
+.env.*.local
+.DS_Store
+.idea
+*.swp
+*.swo
+*~
+.vscode
+
+/.claude
